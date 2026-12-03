@@ -58,7 +58,11 @@ check http3 QUIC (default : Y) (Y/N) ? 🟩 [LEAVE THIS QUESTION BLANK] 🟩
 ```
 
 ```
-how many times to repeat each test (default: 1) : 🟩 [LEAVE THIS QUESTION BLANK] 🟩
+how many times to repeat each test (default: 1) : 🟥 [TYPE "3"] 🟥
+```
+
+```
+enable parallel scan (default : N) (Y/N) ? 🟩 [LEAVE THIS QUESTION BLANK] 🟩
 ```
 
 ```
