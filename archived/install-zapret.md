@@ -54,7 +54,7 @@ check https tls 1.3 (default : N) (Y/N) ? 🟩 [LEAVE THIS QUESTION BLANK] 🟩
 ```
 
 ```
-check http3 QUIC (default : Y) (Y/N) ? 🟩 [LEAVE THIS QUESTION BLANK] 🟩
+check http3 QUIC (default : Y) (Y/N) ? 🟥 [TYPE "N"] 🟥
 ```
 
 ```
