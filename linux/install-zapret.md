@@ -31,12 +31,12 @@ Here it is.
 
 Installation settings can be changed in the following ways.
 
-> | Parameter             | Type   | Default     | Description                                                                                                                                                                             |
-> | --------------------- | ------ | ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-> | `--strict`            | Flag   | `false`     | This parameter allows you to use the strictest method among the blockcheck results.                                                                                                     |
-> | `--parallel`          | Flag   | `false`     | This parameter allows you to run the blockcheck in parallel.                                                                                                                            |
-> | `--blockcheck-domain` | Option | _automatic_ | This tool finds the correct domain name by sequentially testing blocked websites in different countries for blockcheck. This parameter allows you to specify this domain name yourself. |
->
+| Parameter             | Type   | Default     | Description                                                                                                                                                                             |
+| --------------------- | ------ | ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `--strict`            | Flag   | `false`     | This parameter allows you to use the strictest method among the blockcheck results.                                                                                                     |
+| `--parallel`          | Flag   | `false`     | This parameter allows you to run the blockcheck in parallel.                                                                                                                            |
+| `--blockcheck-domain` | Option | _automatic_ | This tool finds the correct domain name by sequentially testing blocked websites in different countries for blockcheck. This parameter allows you to specify this domain name yourself. |
+
 > Example:
 >
 > ```shell
